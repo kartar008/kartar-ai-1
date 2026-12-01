@@ -1,5 +1,5 @@
 // Replace this with your deployed Render backend URL. Never put your API key here.
-const API_BASE_URL = "https://YOUR-BACKEND-NAME.onrender.com";
+const API_BASE_URL = "https://kartar-ai-backend.onrender.com";
 
 const $ = (id) => document.getElementById(id);
 const messagesEl = $("messages");
