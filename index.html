@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="KARTAR AI — your personal AI assistant">
+  <title>KARTAR AI — Personal AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">K</div><div><strong>KARTAR AI</strong><small>PERSONAL ASSISTANT</small></div></div>
+      <button class="new-chat" id="newChat">＋ <span>New chat</span></button>
+      <div class="side-label">YOUR WORKSPACE</div>
+      <button class="side-link active" data-mode="chat">✦ <span>AI Assistant</span></button>
+      <button class="side-link" data-mode="study">▤ <span>Study helper</span></button>
+      <button class="side-link" data-mode="code">⌘ <span>Coding assistant</span></button>
+      <button class="side-link" data-mode="write">✎ <span>Writing studio</span></button>
+      <button class="side-link" data-mode="translate">文 <span>Translator</span></button>
+      <div class="history-head"><span class="side-label">RECENT CHATS</span><button id="clearHistory" title="Clear saved chat history">Clear</button></div>
+      <div class="history-list" id="historyList"></div>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Ready when you are</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="top-title"><span class="live-dot"></span><span id="modeTitle">AI Assistant</span></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">☼</button>
+          <div class="avatar">K</div>
+        </div>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb"><span>✦</span></div>
+          <p class="eyebrow">YOUR IDEAS, UNLIMITED</p>
+          <h1>What can I help<br><span>you create today?</span></h1>
+          <p class="welcome-copy">Ask anything. Learn something new. Build something brilliant.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain how artificial intelligence works in simple words."><b>✦</b><span><strong>Learn something</strong><small>Explain a difficult topic simply</small></span><i>↗</i></button>
+            <button class="suggestion" data-prompt="Write a clean, responsive HTML and CSS landing page for a personal portfolio."><b>⌘</b><span><strong>Build with code</strong><small>Create a website or solve a bug</small></span><i>↗</i></button>
+            <button class="suggestion" data-prompt="Help me write a clear and friendly message to a friend."><b>✎</b><span><strong>Write something</strong><small>Messages, stories and ideas</small></span><i>↗</i></button>
+            <button class="suggestion" data-prompt="Translate 'Hello, how are you? I hope you are doing well.' into Punjabi and Hindi."><b>文</b><span><strong>Translate text</strong><small>Switch between languages</small></span><i>↗</i></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <div class="composer">
+          <textarea id="promptInput" rows="1" placeholder="Message KARTAR AI..." aria-label="Message KARTAR AI"></textarea>
+          <div class="composer-bottom">
+            <div class="composer-hint"><span>✦</span> AI can make mistakes. Verify important information.</div>
+            <button id="sendBtn" class="send-btn" aria-label="Send message">↑</button>
+          </div>
+        </div>
+        <div class="footer-note">POWERED BY AI <span>•</span> MADE BY KARTAR</div>
+      </footer>
+    </main>
+  </div>
+  <div class="mobile-scrim" id="scrim"></div>
+  <script src="app.js"></script>
+</body>
+</html>
